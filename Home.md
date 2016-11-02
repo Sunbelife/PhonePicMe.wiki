@@ -6,4 +6,4 @@ Thinks for your attention, here you can see all the stuff about this little proj
 * 张英杰
 * 王利
 
-![QR](http://www.xdyanjs.com/QR.png)
+![QR](http://www.xdyanjs.com/QR.jpg)
