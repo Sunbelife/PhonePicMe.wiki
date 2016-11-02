@@ -1,1 +1,0 @@
-![QR](www.xdyanjs.com/QR.JPR)
